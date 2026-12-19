@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#ffc5db">
+<title>Planet Donuts • صمّم علبتك</title>
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<div class="sky">
+<header>
+<div class="brand" dir="ltr"><i></i><div>PLANET<br><b>DONUTS</b></div></div>
+<nav><button data-do="home" data-t="menu"></button><button data-do="box" data-t="build"></button><button data-do="mix" data-t="surprise"></button></nav>
+<div class="tools"><button id="lang" data-do="language">EN</button><button class="cart" data-do="box"><i data-icon="bag"></i><span id="bag">0</span></button></div>
+</header>
+<main>
+<section class="visual" dir="ltr">
+<div class="art"><div id="candy" aria-hidden="true"></div>
+<div class="orbit"></div>
+<div class="shadow"></div>
+<div id="figure"><div id="photo" class="ring"></div><canvas id="model" hidden></canvas></div>
+<button id="prev" class="cycle" data-do="prev" data-icon="prev"></button><button id="next" class="cycle" data-do="next" data-icon="next"></button>
+<button class="view" data-do="spin"><i data-icon="cube"></i><span id="viewText"></span></button>
+</div>
+</section>
+<section class="info">
+<div class="copy"><div id="script" dir="ltr"></div><h1 id="name"></h1><p id="desc"></p></div>
+<div id="flavors"></div>
+<div class="order"><button class="primary" id="add" data-do="add"><i data-icon="plus"></i><span id="addText"></span><b id="price"></b></button>
+<div class="quantity" dir="ltr"><button data-do="less" data-icon="minus"></button><strong id="amount">1</strong><button data-do="more" data-icon="plus"></button></div></div>
+</section>
+</main>
+</div>
+<div class="mobileSizes"><b data-t="sizeLabel"></b><div class="sizes"></div></div>
+<section class="bench" id="bench">
+<div class="options"><h2 data-t="boxTitle"></h2><div class="sizes"></div><button class="mix" data-do="mix"><i data-icon="dice"></i><span data-t="mix"></span></button></div>
+<div class="table"><div id="tray" class="tray"></div></div>
+<div class="review"><div class="total"><span id="count"></span><strong id="total"></strong></div><button class="dark" data-do="box" data-t="review"></button></div>
+</section>
+<footer data-t="demo"></footer>
+<div class="dock"><button data-do="box"><span id="mini"></span><span id="dockText"></span><b id="dockTotal"></b></button></div>
+<div id="notice" role="status"></div>
+<dialog id="panel">
+<div class="sheetTop"><h2 id="heading"></h2><button data-do="close" data-icon="close"></button></div>
+<div id="edit"><div class="sizes"></div><div class="table"><div id="preview" class="tray"></div><div class="lid" dir="ltr">PLANET <b>DONUTS</b></div></div>
+<p id="hint"></p><div class="actions"><button class="mix" data-do="mix"><i data-icon="dice"></i><span data-t="mix"></span></button><button data-do="clear" data-t="empty"></button></div></div>
+<div id="summary" hidden></div><div class="total"><span id="orderCount"></span><strong id="sum"></strong></div>
+<button class="primary" data-do="continue" id="proceed"></button>
+<button id="back" data-do="back" hidden></button><p class="disclaimer" data-t="demo"></p>
+</dialog>
+<script src="glaze.js"></script><script src="studio.js"></script>
+</body></html>
